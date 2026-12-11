@@ -1,7 +1,7 @@
 // Darts Scorer (family edition) service worker – precache, offline-first.
 // A new version installs in the background and WAITS; it activates only when the user taps "Update now"
 // (message SKIP_WAITING). No automatic skipWaiting → a running game is never interrupted.
-const VERSION = "66a92db162";
+const VERSION = "be3c8b601d";
 const CACHE = "darts-family-" + VERSION;
 const ASSETS = ["/","/index.html","/app.js","/app.css","/manifest.webmanifest","/icons/apple-touch-icon.png","/icons/icon-192.png","/icons/icon-512.png","/icons/icon-maskable-512.png"];
 self.addEventListener("install", (e) => {
